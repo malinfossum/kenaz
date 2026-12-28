@@ -121,7 +121,7 @@ export function createView(root) {
 // imported — a ?raw import would reach out of Kenaz.Web for five path strings
 // on a logo that rarely changes. Change one, change the other.
 //
-// Colour comes from CSS (.brand-mark in main.css), not from fill/stroke
+// Color comes from CSS (.brand-mark in main.css), not from fill/stroke
 // attributes, so the mark follows the light theme. var() does not work in a
 // presentation attribute, only in a stylesheet.
 function brandMark() {

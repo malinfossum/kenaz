@@ -2,7 +2,7 @@ namespace Kenaz.Core;
 
 /// <summary>
 /// The journal coordinates check-ins on top of a repository. It owns the one-per-date rule
-/// and derives "today" from an injected clock so behaviour is deterministic in tests.
+/// and derives "today" from an injected clock so behavior is deterministic in tests.
 /// </summary>
 public class WellbeingJournal
 {
