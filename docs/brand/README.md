@@ -1,7 +1,7 @@
 # Kenaz brand assets
 
 The **Lantern** identity: a faceted frame protecting a private reflection, with a
-central flame that reveals patterns without judging them. Cool blue-grey light on a
+central flame that reveals patterns without judging them. Cool blue-gray light on a
 true-black ground: *held light, private reflection.*
 
 ## Files
@@ -20,7 +20,7 @@ true-black ground: *held light, private reflection.*
 The shipped app icons live in `Kenaz.Web/public/icons/` and the Open Graph card at
 `Kenaz.Web/public/og.png`, since both are served with the app rather than read from here.
 
-## Colour
+## Color
 
 The mark uses the Kenaz palette directly, so it sits on the app without adjustment:
 

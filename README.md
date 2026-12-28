@@ -1,6 +1,6 @@
-![Kenaz: bring it into the light](docs/brand/banner.png)
-
 # Kenaz
+
+![Kenaz: bring it into the light](docs/brand/banner.png)
 
 A private, local-first daily wellbeing check-in: log mood, energy, and sleep, and see your patterns over time. *Bring it into the light.*
 
@@ -28,39 +28,26 @@ To me, Kenaz is about consistency, reflection, and the self-care that lets you b
 
 ## The mark
 
-The **Lantern**: a faceted frame protecting a private reflection, with a flame at its centre that reveals patterns without judging them. A light you hold up to understand your week.
+The **Lantern**: a faceted frame protecting a private reflection, with a flame at its center that reveals patterns without judging them. A light you hold up to understand your week.
 
-Assets, colours, and usage notes live in [`docs/brand/`](docs/brand/README.md).
+Assets, colors, and usage notes live in [`docs/brand/`](docs/brand/README.md).
 
-## Foundations
+## Stack
 
-The app grew out of a C# solution that still lives here and remains the base for a planned native desktop version.
+Vanilla JavaScript, Vite, IndexedDB, service worker · C#, .NET 10, ASP.NET Core, SQLite · Vitest, NUnit, Biome · CI via Ward
 
-- `Kenaz.Core`: domain model, rules, and insights. No `Console`; file IO is isolated to the storage adapters behind a repository interface.
-- `Kenaz.Console`: console front-end over `Kenaz.Core`, with its own SQLite store at `%APPDATA%\Kenaz\checkins.db`.
-- `Kenaz.Api`: loopback-only HTTP API over the same check-ins, bound to `127.0.0.1` and guarded by a bearer token.
-- `Kenaz.Tests`: NUnit.
-
-```powershell
-dotnet build Kenaz.slnx
-dotnet test Kenaz.slnx
-dotnet run --project Kenaz.Console
-```
-
-The console app can export its check-ins as JSON in the same format the web app imports, which is how existing data moves onto a phone.
+The app grew out of the C# solution, which still lives here and remains the base for a planned native desktop version.
 
 ## Development
 
-The app is vanilla JavaScript on an MVC split, built with Vite. Styling comes from a shared design-system consumed as a read-only folder under `Kenaz.Web/public/design-system`. Edit it upstream, never here.
+Commands, tests, folder layout and the C# projects: [docs/development.md](docs/development.md)
 
-```bash
-cd Kenaz.Web
-npm install
-npm run dev
-npm test
-npm run build
-```
+## Links
 
-## Licence
+- [Open the app](https://malinfossum.github.io/kenaz/)
+- [Releases](https://github.com/malinfossum/kenaz/releases)
+- [Report an issue](https://github.com/malinfossum/kenaz/issues)
 
-Apache License 2.0. See [LICENSE](LICENSE).
+## License
+
+Apache License 2.0, see [LICENSE](LICENSE).
